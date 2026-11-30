@@ -1,5 +1,22 @@
 # AI Security Analyst
 
+<div align="center">
+
+[![Backend CI](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/backend-ci.yml)
+[![Frontend CI](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/frontend-ci.yml)
+[![CodeQL](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/badge/release-v1.0.0-2ea44f?style=flat)](https://github.com/alianisreyesr/ai-security-analyst/releases/tag/v1.0.0)
+[![License](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
+
+![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+</div>
+
 AI Security Analyst is a portfolio-grade security operations platform that turns
 raw telemetry into explainable, reviewable investigations. It ingests heterogeneous
 logs, normalizes them into one event contract, applies deterministic detection and
@@ -8,6 +25,10 @@ risk scoring, and uses AI only to explain evidence—not to invent or replace it
 > **Status:** v1.0.0 stable release  
 > **Validated baseline:** 110+ tests, at least 85% backend line coverage  
 > **License:** MIT
+
+## Portfolio preview
+
+![AI Security Analyst Overview Dashboard](docs/assets/overview.png)
 
 ## Why it matters
 
@@ -95,7 +116,7 @@ No private telemetry or external AI service is required. See
 |---|---|
 | Backend | Python 3.12, FastAPI, Pydantic, SQLAlchemy, Alembic |
 | Database | PostgreSQL 17 |
-| Frontend | React 18, TypeScript, Vite, custom responsive CSS |
+| Frontend | React 19, TypeScript, Vite 8, custom responsive CSS |
 | Runtime | Docker, Docker Compose, Nginx, Uvicorn |
 | Quality | Pytest, pytest-cov, Ruff, mypy |
 | Security CI | pip-audit, Bandit, Trivy |
@@ -186,7 +207,7 @@ See [the threat model](docs/THREAT_MODEL.md),
 - [Product UI accessibility review](docs/UI_ACCESSIBILITY.md)
 - [Release process](docs/RELEASING.md)
 - [v1.0.0 release notes](docs/releases/v1.0.0.md)
-- [Portfolio and resume narrative](PORTFOLIO.md)
+- [Portfolio and resume narrative](docs/PORTFOLIO.md)
 - [Contribution workflow](CONTRIBUTING.md)
 
 ## Roadmap status
@@ -204,7 +225,7 @@ See [the threat model](docs/THREAT_MODEL.md),
 v1.0.0 completes the documented release gate, synthetic demo, product UI,
 release automation, changelog, and portfolio narrative.
 
-See [AI_SECURITY_ANALYST_PLAN.md](AI_SECURITY_ANALYST_PLAN.md) and the
+See [AI_SECURITY_ANALYST_PLAN.md](docs/AI_SECURITY_ANALYST_PLAN.md) and the
 [v1.0 milestone](https://github.com/alianisreyesr/ai-security-analyst/issues/8).
 
 ## License

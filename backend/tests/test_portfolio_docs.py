@@ -2,7 +2,7 @@ from pathlib import Path
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 README = REPOSITORY_ROOT / "README.md"
-PLAN = REPOSITORY_ROOT / "AI_SECURITY_ANALYST_PLAN.md"
+PLAN = REPOSITORY_ROOT / "docs/AI_SECURITY_ANALYST_PLAN.md"
 REQUIRED_GUIDES = (
     "docs/ARCHITECTURE.md",
     "docs/API_REFERENCE.md",
@@ -13,7 +13,7 @@ REQUIRED_GUIDES = (
     "docs/UI_ACCESSIBILITY.md",
     "docs/RELEASING.md",
     "docs/releases/v1.0.0.md",
-    "PORTFOLIO.md",
+    "docs/PORTFOLIO.md",
 )
 
 
