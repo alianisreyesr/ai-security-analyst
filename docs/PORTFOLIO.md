@@ -28,8 +28,8 @@ abstractions, an accessible synthetic demo, and automated quality/security gates
 
 ## Technology
 
-Python 3.12, FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL 17, React 18,
-TypeScript, Vite, Docker Compose, Nginx, Pytest, Ruff, mypy, Bandit, pip-audit,
+Python 3.12, FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL 17, React 19,
+TypeScript, Vite 8, Docker Compose, Nginx, Pytest, Ruff, mypy, Bandit, pip-audit,
 Trivy, and GitHub Actions.
 
 ## Resume-ready bullets
@@ -42,7 +42,7 @@ Trivy, and GitHub Actions.
 
 ## Review links
 
-- [README](README.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Guided demo](docs/DEMO.md)
+- [README](../README.md)
+- [Architecture](ARCHITECTURE.md)
+- [Guided demo](DEMO.md)
 - [v1.0.0 release](https://github.com/alianisreyesr/ai-security-analyst/releases/tag/v1.0.0)
