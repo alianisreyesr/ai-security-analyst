@@ -18,7 +18,8 @@ def test_release_metadata_is_consistent_and_documented() -> None:
     assert f'version="{version}"' in app
     assert f"## [{version}]" in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     assert (ROOT / f"docs/releases/v{version}.md").is_file()
-    assert "resume-ready bullets" in (ROOT / "docs/PORTFOLIO.md").read_text(encoding="utf-8").lower()
+    portfolio_doc = (ROOT / "docs/PORTFOLIO.md").read_text(encoding="utf-8").lower()
+    assert "resume-ready bullets" in portfolio_doc
     result = subprocess.run(
         [sys.executable, "scripts/check_version.py", "--expected", f"v{version}"],
         cwd=ROOT, capture_output=True, text=True, check=False,
