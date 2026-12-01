@@ -9,6 +9,7 @@ import type {
   ThreatTimelineResponse,
 } from "./types";
 
+const API_BASE = import.meta.env.VITE_API_URL ?? "";
 const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 
 const API_KEY_STORAGE = "ai-security-analyst-api-key";
@@ -46,7 +47,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     headers.set("X-API-Key", apiKey);
   }
 
-  const response = await fetch(path, { ...init, headers });
+  const response = await fetch(`${API_BASE}${path}`, { ...init, headers });
   if (!response.ok) {
     let detail = response.statusText;
     try {
