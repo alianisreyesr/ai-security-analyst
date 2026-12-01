@@ -6,7 +6,7 @@
 [![Frontend CI](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/frontend-ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/badge/release-v1.0.0-2ea44f?style=flat)](https://github.com/alianisreyesr/ai-security-analyst/releases/tag/v1.0.0)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/ai-security-analyst/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel_%2B_Render-000000?style=flat&logo=vercel&logoColor=white)](https://ai-security-analyst.vercel.app/)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat&logo=python&logoColor=white)
@@ -16,7 +16,7 @@
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-[**Live Demo**](https://alianisreyesr.github.io/ai-security-analyst/) · [Preview](#portfolio-preview) · [Case study](docs/CASE_STUDY.md) · [Guided demo](#guided-demo) · [Architecture](#architecture) · [Quick start](#quick-start)
+[**Live Demo (Vercel + Render)**](https://ai-security-analyst.vercel.app/) · [Static Demo](https://alianisreyesr.github.io/ai-security-analyst/) · [Preview](#portfolio-preview) · [Case study](docs/CASE_STUDY.md) · [Guided demo](#guided-demo) · [Architecture](#architecture) · [Quick start](#quick-start)
 
 </div>
 
