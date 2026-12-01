@@ -1,3 +1,4 @@
+import { demoApi } from "./demoApi";
 import type {
   AnalysisRunResponse,
   BatchIngestResponse,
@@ -7,6 +8,8 @@ import type {
   ThreatListResponse,
   ThreatTimelineResponse,
 } from "./types";
+
+const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === "true";
 
 const API_KEY_STORAGE = "ai-security-analyst-api-key";
 let inMemoryApiKey = "";
@@ -57,7 +60,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   return (await response.json()) as T;
 }
 
-export const api = {
+const liveApi = {
   health: () => request<HealthResponse>("/health"),
   events: (limit = 50) =>
     request<EventListResponse>(`/api/v1/events?limit=${limit}`),
@@ -78,3 +81,5 @@ export const api = {
       body: JSON.stringify({ limit: 5000 }),
     }),
 };
+
+export const api = DEMO_MODE ? demoApi : liveApi;
