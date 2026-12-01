@@ -16,7 +16,7 @@
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-[**Live Demo**](https://alianisreyesr.github.io/ai-security-analyst/) · [Preview](#portfolio-preview) · [Guided demo](#guided-demo) · [Architecture](#architecture) · [Quick start](#quick-start)
+[**Live Demo**](https://alianisreyesr.github.io/ai-security-analyst/) · [Preview](#portfolio-preview) · [Case study](docs/CASE_STUDY.md) · [Guided demo](#guided-demo) · [Architecture](#architecture) · [Quick start](#quick-start)
 
 </div>
 
@@ -31,9 +31,18 @@ risk scoring, and uses AI only to explain evidence—not to invent or replace it
 
 ## Portfolio preview
 
-| Security operations overview | Deterministic threat detections |
-|---|---|
-| ![AI Security Analyst Overview Dashboard](docs/assets/overview.png) | ![AI Security Analyst Threats View](docs/assets/threats.png) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><b>Security operations overview</b></td>
+    <td width="50%" align="center"><b>Deterministic threat detections</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/overview.png" alt="AI Security Analyst Overview Dashboard" /></td>
+    <td width="50%"><img src="docs/assets/threats.png" alt="AI Security Analyst Threats View" /></td>
+  </tr>
+</table>
+
+See the [case study](docs/CASE_STUDY.md) for the operational problem, architecture trade-offs, verified evidence, and production boundary.
 
 ## Why it matters
 
