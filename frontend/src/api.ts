@@ -9,28 +9,26 @@ import type {
 } from "./types";
 
 const API_KEY_STORAGE = "ai-security-analyst-api-key";
+let inMemoryApiKey = "";
 
-// The key lives in sessionStorage so it is dropped when the tab closes and is
-// never persisted to disk. Any XSS could still read it while the tab is open.
+// Keep the API key strictly in memory so it is never persisted to Web Storage.
 export function getApiKey(): string {
   try {
-    // Remove keys persisted by earlier versions that used localStorage.
     localStorage.removeItem(API_KEY_STORAGE);
-    return sessionStorage.getItem(API_KEY_STORAGE) ?? "";
+    sessionStorage.removeItem(API_KEY_STORAGE);
   } catch {
-    return "";
+    // Ignore storage errors in private or restricted environments.
   }
+  return inMemoryApiKey;
 }
 
 export function setApiKey(value: string): void {
+  inMemoryApiKey = value.trim();
   try {
-    if (value.trim()) {
-      sessionStorage.setItem(API_KEY_STORAGE, value.trim());
-    } else {
-      sessionStorage.removeItem(API_KEY_STORAGE);
-    }
+    localStorage.removeItem(API_KEY_STORAGE);
+    sessionStorage.removeItem(API_KEY_STORAGE);
   } catch {
-    // Storage may be unavailable (private mode); the key is then simply not retained.
+    // Ignore storage errors in private or restricted environments.
   }
 }
 
