@@ -30,11 +30,11 @@ def _safe_request_id(value: str | None) -> str:
 
 def _trusted_networks() -> list[IPNetwork]:
     networks: list[IPNetwork] = []
-    for entry in settings.trusted_proxy_list:
+    for index, entry in enumerate(settings.trusted_proxy_list):
         try:
             networks.append(ipaddress.ip_network(entry, strict=False))
         except ValueError:
-            logger.warning("Ignoring invalid TRUSTED_PROXIES entry: %r", entry)
+            logger.warning("Ignoring invalid TRUSTED_PROXIES entry at index %d", index)
     return networks
 
 
