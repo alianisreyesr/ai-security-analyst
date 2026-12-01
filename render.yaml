@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: ai-security-analyst-api
+    runtime: python
+    region: oregon
+    plan: free
+    branch: main
+    rootDir: backend
+
+    buildCommand: pip install -r requirements.txt && pip install --no-deps .
+    startCommand: alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+    healthCheckPath: /health
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: APP_ENV
+        value: demo
+      - key: AUTH_ENABLED
+        value: "false"
+      - key: RATE_LIMIT_ENABLED
+        value: "true"
+      - key: ENABLE_API_DOCS
+        value: "true"
+      - key: DATABASE_URL
+        value: "sqlite:///./ai_security_analyst.db"
+      - key: CORS_ALLOWED_ORIGINS
+        value: "https://ai-security-analyst.vercel.app"
