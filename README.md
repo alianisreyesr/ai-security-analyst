@@ -6,6 +6,7 @@
 [![Frontend CI](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/frontend-ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/ai-security-analyst/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/badge/release-v1.0.0-2ea44f?style=flat)](https://github.com/alianisreyesr/ai-security-analyst/releases/tag/v1.0.0)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/ai-security-analyst/)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat)](LICENSE)
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat&logo=python&logoColor=white)
@@ -14,6 +15,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+[**Live Demo**](https://alianisreyesr.github.io/ai-security-analyst/) · [Preview](#portfolio-preview) · [Guided demo](#guided-demo) · [Architecture](#architecture) · [Quick start](#quick-start)
 
 </div>
 
@@ -28,7 +31,9 @@ risk scoring, and uses AI only to explain evidence—not to invent or replace it
 
 ## Portfolio preview
 
-![AI Security Analyst Overview Dashboard](docs/assets/overview.png)
+| Security operations overview | Deterministic threat detections |
+|---|---|
+| ![AI Security Analyst Overview Dashboard](docs/assets/overview.png) | ![AI Security Analyst Threats View](docs/assets/threats.png) |
 
 ## Why it matters
 
